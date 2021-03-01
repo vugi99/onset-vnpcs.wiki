@@ -33,11 +33,11 @@ local VNPCS = ImportPackage("vnpcs")
 
 ### GetVNPCMoveType(npc)
 * npc : npc id
-#### Returns the move type, false if he is not moving or on error
+#### Returns the [move type](https://github.com/vugi99/onset-vnpcs/wiki/Move-Types), false if he is not moving or on error
 
 ### GetVNPCTargetType(npc)
 * npc : npc id
-#### Returns the target type, false if he is not moving or on error
+#### Returns the [target type](https://github.com/vugi99/onset-vnpcs/wiki/Target-Types), false if he is not moving or on error
 
 ### GetVNPCTarget(npc)
 * npc : npc id

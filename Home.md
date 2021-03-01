@@ -1,2 +1,5 @@
 # [Setup](https://github.com/vugi99/onset-vnpcs/wiki/Setup)
 # [Server functions](https://github.com/vugi99/onset-vnpcs/wiki/Server-functions)
+# [Server events](https://github.com/vugi99/onset-vnpcs/wiki/Server-events)
+# [Move Types](https://github.com/vugi99/onset-vnpcs/wiki/Move-Types)
+# [Target Types](https://github.com/vugi99/onset-vnpcs/wiki/Target-Types)
